@@ -3,7 +3,7 @@
 A single-page web application built for the FileSure take-home project that turns raw Indian company filings (`filings.json`) into a clear, 1-minute story for business owners, CAs, and lawyers.
 
 **Repository:** https://github.com/therisag26/tarangini-company-story  
-**Live Demo:** [Add your GitHub Pages / Vercel / Netlify URL here]
+**Live Demo:** https://therisag26.github.io/tarangini-company-story/
 
 > **Note:** As stated in the source data, *Tarangini Packaging Private Limited* and every figure in the dataset are made up.
 
